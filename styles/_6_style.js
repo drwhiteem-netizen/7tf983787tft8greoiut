@@ -54,6 +54,22 @@ function categories__6(feature, value, size, resolution, labelText,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
+
+        case 'СНЕГ':
+            return [ new ol.style.Style({
+        image: new ol.style.RegularShape({radius: 6.966666666666663 + size, points: 5,
+            radius2: 3.4833333333333316, displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(184,8,8,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.76}), fill: new ol.style.Fill({color: 'rgba(184,8,8,1.0)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    }),new ol.style.Style({
+        image: new ol.style.RegularShape({radius: 7.6 + size, points: 5,
+            radius2: 3.8, displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(255,0,0,1.0)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.76}), fill: new ol.style.Fill({color: 'rgba(255,0,0,1.0)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
     }};
 
 var style__6 = function(feature, resolution){
